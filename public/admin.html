@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palestra - Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrapper">
+        <div>
+          <h1>Palestra Admin</h1>
+          <p class="muted">Gestisci lezioni, cancellazioni e iscritti.</p>
+        </div>
+        <nav>
+          <a href="admin.html">Admin</a>
+          <a href="user.html">Utente</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Nuova lezione</h2>
+        <form id="lesson-form">
+          <label>
+            Titolo lezione
+            <input type="text" name="title" placeholder="Es. Yoga Flow" required />
+          </label>
+          <label>
+            Data e ora
+            <input type="datetime-local" name="datetime" required />
+          </label>
+          <label>
+            Capienza massima
+            <input type="number" name="capacity" min="1" value="10" required />
+          </label>
+          <button type="submit">Crea lezione</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Lezioni programmate</h2>
+        <div id="lessons" class="grid"></div>
+      </section>
+
+      <section>
+        <h2>Iscritti selezionati</h2>
+        <div id="attendees" class="list"></div>
+      </section>
+    </main>
+
+    <footer>Gestione palestra - pannello amministratore</footer>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

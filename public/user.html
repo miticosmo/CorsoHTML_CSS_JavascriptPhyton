@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palestra - Utente</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrapper">
+        <div>
+          <h1>Palestra Utente</h1>
+          <p class="muted">Prenota, disdici e consulta il tuo storico lezioni.</p>
+        </div>
+        <nav>
+          <a href="admin.html">Admin</a>
+          <a href="user.html">Utente</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Registrazione utente</h2>
+        <form id="user-form">
+          <label>
+            Nome e cognome
+            <input type="text" name="name" placeholder="Es. Luca Bianchi" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="utente@email.com" required />
+          </label>
+          <button type="submit">Registrati / Accedi</button>
+        </form>
+        <div id="user-info" class="notice" hidden></div>
+      </section>
+
+      <section>
+        <h2>Lezioni disponibili</h2>
+        <div id="lesson-list" class="grid"></div>
+      </section>
+
+      <section>
+        <h2>Storico prenotazioni</h2>
+        <div id="booking-history" class="list"></div>
+      </section>
+    </main>
+
+    <footer>Gestione palestra - area utenti</footer>
+
+    <script src="user.js"></script>
+  </body>
+</html>
